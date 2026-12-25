@@ -1,5 +1,7 @@
 # 🧾 BillBol
 
+[![CI](https://github.com/Anish-3o/BillBol/actions/workflows/ci.yml/badge.svg)](https://github.com/Anish-3o/BillBol/actions/workflows/ci.yml)
+
 **Bolo, aur bill taiyaar.** Just speak, and the bill is ready.
 
 BillBol is a voice-first shop manager for Indian kirana stores. Shopkeepers bill by voice in
@@ -7,6 +9,8 @@ Hindi, Hinglish or Marathi, or with any barcode scanner, print on any printer, k
 khata, and get daily insights from a built-in assistant called Ramu.
 
 **Live demo:** [billbol.vercel.app](https://billbol.vercel.app). Press *Try the live demo*; no sign-up needed.
+
+![BillBol dashboard with Ramu's briefing, sales figures and the sales trend](docs/screenshot-dashboard.png)
 
 ## Highlights
 
@@ -17,6 +21,12 @@ khata, and get daily insights from a built-in assistant called Ramu.
 - 🤖 **Ramu, the assistant:** morning briefing, sales questions and restock suggestions
 - 📱 **Installs as an app** from the website and opens without internet
 - 🏪 **Multi-tenant**, with owner and staff logins
+
+## Screenshots
+
+| New bill | Udhaar khata on a phone |
+| --- | --- |
+| <img src="docs/screenshot-new-bill.png" alt="New bill page with voice order, product search and the current bill" width="560"> | <img src="docs/screenshot-khata-mobile.png" alt="Udhaar khata on a phone, showing the total to collect and customer balances" width="220"> |
 
 ## Tech stack
 
